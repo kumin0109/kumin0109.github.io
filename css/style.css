@@ -449,8 +449,35 @@ img { max-width: 100%; display: block; }
   color: var(--purple);
   letter-spacing: 0.06em;
 }
-.timeline-content h3 { font-size: 1.05rem; font-weight: 700; margin: 6px 0 8px; }
+.timeline-content h3 {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin: 6px 0 8px;
+}
 .timeline-content p { font-size: 0.9rem; color: var(--ink-soft); }
+
+.award-grade {
+  display: inline-block;
+  font-size: 0.86rem;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  padding: 5px 16px;
+  border-radius: 999px;
+  line-height: 1.3;
+}
+.grade-mid {
+  background: var(--purple-soft);
+  color: var(--purple-deep);
+}
+.grade-top {
+  background: linear-gradient(90deg, var(--purple), var(--purple-deep));
+  color: #fff;
+  box-shadow: 0 4px 14px var(--purple-glow);
+}
 
 /* ---------- Contact ---------- */
 .contact-section { text-align: center; }
