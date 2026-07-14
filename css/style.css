@@ -367,18 +367,58 @@ img { max-width: 100%; display: block; }
   margin-top: 20px;
 }
 .goal-media img {
-  width: 100%;
+  display: block;
+  width: 150px;
+  margin: 0 auto;
   aspect-ratio: 3 / 4;
   object-fit: cover;
   border-radius: var(--radius-sm);
   border: 1px solid var(--line);
   box-shadow: var(--shadow-sm);
+  cursor: zoom-in;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.goal-media img:hover {
+  transform: translateY(-2px) scale(1.03);
+  box-shadow: var(--shadow-md);
 }
 .goal-media figcaption {
   margin-top: 10px;
   font-size: 0.82rem;
   color: var(--ink-faint);
   text-align: center;
+}
+
+/* ---------- Lightbox ---------- */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  background: rgba(10, 8, 16, 0.88);
+  backdrop-filter: blur(6px);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.25s ease;
+  cursor: zoom-out;
+}
+.lightbox.open {
+  opacity: 1;
+  visibility: visible;
+}
+.lightbox img {
+  max-width: min(90vw, 520px);
+  max-height: 85vh;
+  border-radius: var(--radius);
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.5);
+  transform: scale(0.96);
+  transition: transform 0.25s ease;
+}
+.lightbox.open img {
+  transform: scale(1);
 }
 
 /* ---------- Projects ---------- */
