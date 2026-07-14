@@ -388,6 +388,10 @@ img { max-width: 100%; display: block; }
   color: var(--ink-faint);
   text-align: center;
 }
+.goal-media figcaption strong {
+  color: var(--purple-deep);
+  font-weight: 800;
+}
 
 /* ---------- Lightbox ---------- */
 .lightbox {
