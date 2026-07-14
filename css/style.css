@@ -363,6 +363,24 @@ img { max-width: 100%; display: block; }
 }
 .strategy-box p { font-size: 0.9rem; color: var(--ink-soft); }
 
+.goal-media {
+  margin-top: 20px;
+}
+.goal-media img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow-sm);
+}
+.goal-media figcaption {
+  margin-top: 10px;
+  font-size: 0.82rem;
+  color: var(--ink-faint);
+  text-align: center;
+}
+
 /* ---------- Projects ---------- */
 .project-grid {
   display: grid;
